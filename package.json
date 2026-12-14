@@ -39,7 +39,7 @@
     "express": "^5.3.0",
     "mongoose": "^9.12.1",
     "multer": "^2.5.0",
-    "node-stream-zip": "^1.16.0",
+    "node-stream-zip": "^1.17.0",
     "sanitize-html": "^2.18.2",
     "yauzl": "^3.4.0"
   },
